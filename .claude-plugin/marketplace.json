@@ -1,0 +1,17 @@
+{
+  "name": "claude-skills",
+  "description": "Personal marketplace of Claude Code Agent Skills (and, later, plugins / MCP servers).",
+  "version": "0.1.0",
+  "owner": {
+    "name": "h5kk",
+    "email": "31630310+h5kk@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "writing",
+      "source": "./plugins/writing",
+      "description": "Skills that shape how Claude writes - output style, summarization, tone.",
+      "keywords": ["writing", "summarization", "tldr", "output-style"]
+    }
+  ]
+}

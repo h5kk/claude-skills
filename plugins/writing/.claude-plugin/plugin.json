@@ -1,0 +1,14 @@
+{
+  "name": "writing",
+  "displayName": "Writing",
+  "version": "0.1.0",
+  "description": "Skills that shape how Claude writes - output style, summarization, and tone. Currently: llm-tldr.",
+  "author": {
+    "name": "h5kk",
+    "url": "https://github.com/h5kk"
+  },
+  "homepage": "https://github.com/h5kk/claude-skills",
+  "repository": "https://github.com/h5kk/claude-skills",
+  "license": "MIT",
+  "keywords": ["writing", "tldr", "summarization", "output-style"]
+}
